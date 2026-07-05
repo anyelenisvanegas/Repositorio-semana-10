@@ -1,0 +1,22 @@
+Historias de Usuario para una Solución Comunitaria
+
+1. Como habitante de la comunidad, quiero reportar
+un problema para que las autoridades o el comite
+puedan revisarlo. (Prioridad: Alta)
+
+2. Como líder comunitario, quiero recibir una notificación
+en Telegram cuando haya un nuevo reporte para darle
+seguimiento. (Prioridad: Alta)
+
+3. Como integrante de la veeduría, quiero consultar los
+reportes registrados para verificar su estado y avance
+(Prioridad: Media)
+
+4. Como ciudadano, quiero recibir información sobre el
+progreso de mi reporte para saber si ya fue atendido.
+(Prioridad: Media)
+
+5. Como administrador del sistema, quiero ver un listado
+de todos los reportes para organizar mejor el trabajo
+de la comunidad. (Prioridad: Baja)
+

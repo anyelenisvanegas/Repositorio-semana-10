@@ -1,0 +1,18 @@
+escribe un texto de 8 a 10 líneas respondiendo:
+
+¿Por qué las metodologías ágiles,la automatización y
+canales como Telegram pueden ayudar a organizar mejor
+una una comunidad o un proceso de participación
+ciudadana?
+
+Las metodologías ágiles ayudan a organizar mejor las
+tareas y adaptarse a los cambios. La automatización
+permite ahorrar tiempo al realizar tareas repetitivas.
+Telegram facilita la comunicación rápida entre los
+participantes. También sirve para enviar avisos y
+convocatorias de manera oportuna. Estas herramientas
+mejoran la coordinación del trabajo en equipo. Además, 
+mantienen a la comunidad informada sobre las actividades
+Esto favorece una mayor participación ciudadana. En conjunto,
+hacen que los procesos sean más eficientes y organizados.
+
